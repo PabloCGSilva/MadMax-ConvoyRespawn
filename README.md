@@ -4,7 +4,7 @@ Makes destroyed convoys in Mad Max (2015, PC) come back — in the same play
 session, driven by the game's own logic, without touching the wreck, the
 hood ornament or the region Threat.
 
-**Status: public beta (v0.9.5-beta2, Enhanced Convoys + World Repop).** Made on the GOG build of
+**Status: public beta (v0.9.6-beta1, Enhanced Convoys + World Repop + new convoys; the plugin in this repository is still v0.9.5-beta2).** Made on the GOG build of
 `AVAMain.exe` (2015-12-07) and tested on it and on the Steam build of `MadMax.exe` (2015-10-22). The game
 functions are found by byte signature; the Steam executable runs a re-encoded copy of its code, so every
 signature also has a Steam form. If anything can't be found, the mod disables itself and says so.
@@ -12,6 +12,13 @@ signature also has a Steam form. If anything can't be found, the mod disables it
 ➡ **Players: grab the zip from the [Releases](../../releases) page.** The
 README inside explains installation, how it works and how to
 report problems.
+
+## New convoys (v0.9.6-beta1)
+
+The v0.9.6-beta1 packages (one for GOG, one for Steam) add four convoys on new routes,
+new leaders for the game's own convoys (War R.I.P. with its tanker, Skullbox, Rustlung, Land Mover, Big Chief Chariot) and enemies on
+motorcycles. They need [Enhanced Garage](https://github.com/PabloCGSilva/MadMax-EnhancedArchangels) v0.9.4-beta4: their code is in that
+mod's plugin (`convoy/`, `moto/`, `hitch/`; v0.9.5-beta1, in the package). This repository's plugin did not change.
 
 ## World Repop (v0.9.4-beta1, Steam since v0.9.5-beta1)
 
